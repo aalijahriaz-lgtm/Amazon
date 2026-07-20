@@ -1,0 +1,295 @@
+/* ===========================
+   GOOGLE FONT RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#eaeded;
+    color:#111;
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+    outline:none;
+    transition:.3s;
+    font-family:'Poppins',sans-serif;
+}
+
+input,select{
+    outline:none;
+    border:none;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+}
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+
+section{
+    padding:40px 6%;
+}
+
+section h2{
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.shop-btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#ff9900;
+    color:#fff;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.shop-btn:hover{
+    background:#e67e00;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   PRODUCT GRID
+=========================== */
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* ===========================
+   PRODUCT CARD
+=========================== */
+
+.product-card{
+
+    background:#fff;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+
+.product-card img{
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+.product-card h3{
+
+    font-size:18px;
+
+    margin:15px;
+
+}
+
+.product-card .price{
+
+    margin:0 15px;
+
+    color:#B12704;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.product-card button{
+
+    width:calc(100% - 30px);
+
+    margin:15px;
+
+    padding:12px;
+
+    background:#ffd814;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+
+.product-card button:hover{
+
+    background:#f7ca00;
+
+}
+
+/* ===========================
+   CATEGORY CARD
+=========================== */
+
+.categories{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.category-card{
+
+    background:#fff;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.category-card img{
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:8px;
+
+}
+
+.category-card h3{
+
+    text-align:center;
+
+    margin-top:15px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+section{
+
+padding:30px;
+
+}
+
+section h2{
+
+font-size:25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.product-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.categories{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.categories{
+
+grid-template-columns:1fr;
+
+}
+
+section{
+
+padding:20px;
+
+}
+
+section h2{
+
+font-size:22px;
+
+}
+
+}

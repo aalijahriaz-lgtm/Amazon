@@ -1,0 +1,268 @@
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+    height:500px;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../images/hero-banner.jpg") center/cover no-repeat;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    color:#fff;
+
+    padding:40px;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:35px;
+    line-height:1.6;
+}
+
+.hero .shop-btn{
+    font-size:18px;
+}
+
+/* ==========================================
+   CATEGORIES
+========================================== */
+
+.categories{
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+.category-card{
+    cursor:pointer;
+    overflow:hidden;
+}
+
+.category-card img{
+    transition:.4s;
+}
+
+.category-card:hover img{
+    transform:scale(1.08);
+}
+
+.category-card h3{
+    margin-top:18px;
+    font-size:20px;
+    color:#222;
+}
+
+/* ==========================================
+   PRODUCTS SECTION
+========================================== */
+
+.products{
+    margin-top:20px;
+}
+
+.products h2{
+    margin-bottom:30px;
+    color:#111;
+}
+
+.product-card{
+    position:relative;
+}
+
+.product-card::before{
+    content:"SALE";
+    position:absolute;
+    top:15px;
+    left:15px;
+
+    background:#cc0c39;
+    color:#fff;
+
+    padding:5px 12px;
+
+    border-radius:4px;
+
+    font-size:12px;
+    font-weight:600;
+}
+
+.product-card h3{
+    min-height:55px;
+}
+
+.product-card button{
+    transition:.3s;
+}
+
+.product-card button:hover{
+    transform:translateY(-2px);
+}
+
+/* ==========================================
+   HOVER EFFECT
+========================================== */
+
+.product-card:hover .price{
+    color:#ff6600;
+}
+
+/* ==========================================
+   NEWSLETTER
+========================================== */
+
+.newsletter{
+
+    background:#232f3e;
+
+    color:#fff;
+
+    margin-top:60px;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.newsletter h2{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.newsletter p{
+    margin-bottom:30px;
+    color:#ddd;
+}
+
+.newsletter form{
+
+    max-width:650px;
+
+    margin:auto;
+
+    display:flex;
+
+}
+
+.newsletter input{
+
+    flex:1;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:8px 0 0 8px;
+
+    font-size:16px;
+
+}
+
+.newsletter button{
+
+    padding:16px 30px;
+
+    background:#ff9900;
+
+    color:#fff;
+
+    border-radius:0 8px 8px 0;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+.newsletter button:hover{
+
+    background:#e68900;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.hero{
+    height:420px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    height:350px;
+    padding:25px;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.hero p{
+    font-size:16px;
+}
+
+.category-card h3{
+    font-size:18px;
+}
+
+.newsletter form{
+    flex-direction:column;
+    gap:15px;
+}
+
+.newsletter input{
+    border-radius:8px;
+}
+
+.newsletter button{
+    border-radius:8px;
+}
+
+}
+
+@media(max-width:500px){
+
+.hero{
+    height:300px;
+}
+
+.hero h1{
+    font-size:26px;
+}
+
+.hero p{
+    font-size:15px;
+}
+
+.hero .shop-btn{
+    padding:12px 25px;
+}
+
+}

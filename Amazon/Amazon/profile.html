@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | Amazon Clone</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<div class="top-navbar">
+
+<div class="logo">
+<a href="index.html">Amazon</a>
+</div>
+
+<div class="search-box">
+
+<input type="text" placeholder="Search Products">
+
+<button>
+
+<i class="fas fa-search"></i>
+
+</button>
+
+</div>
+
+<div class="nav-links">
+
+<a href="profile.html">
+
+<small>Hello</small>
+
+<span>My Account</span>
+
+</a>
+
+<a href="orders.html">
+
+<small>Your</small>
+
+<span>Orders</span>
+
+</a>
+
+<a href="cart.html" class="cart-btn">
+
+<i class="fas fa-shopping-cart"></i>
+
+Cart
+
+<span class="cart-count">0</span>
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ================= PROFILE ================= -->
+
+<section class="auth-container">
+
+<div class="auth-box">
+
+<h1>My Profile</h1>
+
+<form id="profileForm">
+
+<label>Full Name</label>
+
+<input
+type="text"
+id="profileName"
+readonly>
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="profileEmail"
+readonly>
+
+<label>Phone Number</label>
+
+<input
+type="text"
+id="profilePhone"
+placeholder="Add phone number">
+
+<label>Address</label>
+
+<textarea
+id="profileAddress"
+rows="4"
+placeholder="Add your address"></textarea>
+
+<button type="button" id="saveProfile">
+
+Save Profile
+
+</button>
+
+<button
+type="button"
+id="logoutBtn"
+style="background:#dc3545;color:white;margin-top:15px;">
+
+Logout
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<div class="back-top">
+Back to Top
+</div>
+
+<footer>
+
+<div class="footer-middle">
+
+<div class="logo">
+
+Amazon Clone
+
+</div>
+
+<p>
+
+Fast • Secure • Easy Shopping
+
+</p>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Amazon Clone
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Orders | Amazon Clone</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/products.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<div class="top-navbar">
+
+<div class="logo">
+<a href="index.html">Amazon</a>
+</div>
+
+<div class="search-box">
+
+<input type="text" placeholder="Search Products">
+
+<button>
+
+<i class="fas fa-search"></i>
+
+</button>
+
+</div>
+
+<div class="nav-links">
+
+<a href="profile.html">
+
+<small>Hello</small>
+
+<span>My Account</span>
+
+</a>
+
+<a href="orders.html">
+
+<small>Your</small>
+
+<span>Orders</span>
+
+</a>
+
+<a href="cart.html" class="cart-btn">
+
+<i class="fas fa-shopping-cart"></i>
+
+Cart
+
+<span class="cart-count">0</span>
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ================= ORDERS ================= -->
+
+<section class="products-page">
+
+<div style="width:100%;">
+
+<h2 style="margin-bottom:30px;">My Orders</h2>
+
+<div id="ordersContainer">
+
+<!-- Orders Loaded Here -->
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<div class="back-top">
+
+Back to Top
+
+</div>
+
+<footer>
+
+<div class="footer-middle">
+
+<div class="logo">
+
+Amazon Clone
+
+</div>
+
+<p>
+
+Fast • Secure • Easy Shopping
+
+</p>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Amazon Clone
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/orders.js"></script>
+
+</body>
+
+</html>
